@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="id" class="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Sistem Rekomendasi Video YouTube Berbasis K-Means Clustering Machine Learning" />
+  <title>YTCluster — Rekomendasi Video YouTube</title>
+
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Google Fonts: Syne (display) + DM Sans (body) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;500;600;700;800&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600;1,9..40,300&display=swap" rel="stylesheet" />
+
+  <!-- Chart.js -->
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.0/dist/chart.umd.min.js"></script>
+
+  <!-- GSAP -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+
+  <!-- Lucide Icons -->
+  <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.min.js"></script>
+
+  <!-- Tailwind Config -->
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          fontFamily: {
+            display: ['Syne', 'sans-serif'],
+            body: ['DM Sans', 'sans-serif'],
+          },
+          colors: {
+            bg: {
+              primary: '#0F0F0F',
+              card: '#1A1A1A',
+              elevated: '#272727',
+            },
+            border: { DEFAULT: '#3F3F3F' },
+            text: {
+              primary: '#FFFFFF',
+              secondary: '#AAAAAA',
+              muted: '#717171',
+            },
+            accent: {
+              purple: '#8B5CF6',
+              cyan: '#06B6D4',
+            }
+          },
+          animation: {
+            'pulse-slow': 'pulse 2.5s cubic-bezier(0.4, 0, 0.6, 1) infinite',
+            'fade-in': 'fadeIn 0.3s ease-out',
+            'slide-up': 'slideUp 0.35s cubic-bezier(0.16, 1, 0.3, 1)',
+          },
+          keyframes: {
+            fadeIn: {
+              '0%': { opacity: '0', transform: 'translateY(8px)' },
+              '100%': { opacity: '1', transform: 'translateY(0)' },
+            },
+            slideUp: {
+              '0%': { opacity: '0', transform: 'translateY(24px)' },
+              '100%': { opacity: '1', transform: 'translateY(0)' },
+            }
+          }
+        }
+      }
+    }
+  </script>
+
+  <!-- App Styles -->
+  <link rel="stylesheet" href="/src/style.css" />
+</head>
+<body class="bg-bg-primary text-text-primary font-body antialiased">
+
+  <!-- Top Navbar (tablet/desktop) -->
+  <div id="navbar-container"></div>
+
+  <!-- Main Layout -->
+  <div id="app-layout" class="flex min-h-screen">
+    <!-- Left Sidebar (desktop only) -->
+    <div id="sidebar-container"></div>
+
+    <!-- Main Content Area -->
+    <main id="main-content" class="flex-1 min-w-0 pb-20 md:pb-0">
+      <!-- Page: Beranda -->
+      <div id="page-home" class="page hidden"></div>
+      <!-- Page: Pencarian -->
+      <div id="page-search" class="page hidden"></div>
+      <!-- Page: Laporan -->
+      <div id="page-report" class="page hidden"></div>
+      <!-- Page: Belajar -->
+      <div id="page-learning" class="page hidden"></div>
+      <!-- Page: Pengaturan -->
+      <div id="page-settings" class="page hidden"></div>
+    </main>
+  </div>
+
+  <!-- Bottom Navbar (mobile) -->
+  <div id="bottom-navbar-container"></div>
+
+  <!-- Onboarding Popup -->
+  <div id="onboarding-container"></div>
+
+  <!-- Back to Top Button -->
+  <button id="back-to-top"
+    class="fixed bottom-24 right-4 md:bottom-8 md:right-8 z-50 w-10 h-10 rounded-full bg-bg-elevated border border-border flex items-center justify-center text-text-secondary hover:text-text-primary hover:border-accent-purple transition-all duration-200 opacity-0 translate-y-4 pointer-events-none shadow-lg"
+    aria-label="Kembali ke atas">
+    <i data-lucide="chevron-up" class="w-5 h-5"></i>
+  </button>
+
+  <!-- Toast Notification -->
+  <div id="toast-container" class="fixed top-4 right-4 z-[100] flex flex-col gap-2 pointer-events-none"></div>
+
+  <!-- Mobile Filter Bottom Sheet -->
+  <div id="filter-sheet-overlay" class="fixed inset-0 z-40 bg-black/60 hidden opacity-0 transition-opacity duration-300"></div>
+  <div id="filter-sheet" class="fixed bottom-0 left-0 right-0 z-50 bg-bg-elevated rounded-t-2xl border-t border-border hidden translate-y-full transition-transform duration-350">
+    <div id="filter-sheet-content"></div>
+  </div>
+
+  <!-- App Entry Point -->
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,41 @@
+{
+  "k_values": [
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+  ],
+  "inertia": [
+    2028.44,
+    1990.97,
+    1956.17,
+    1920.8,
+    1898.18,
+    1877.98,
+    1843.18,
+    1811.66,
+    1784.82,
+    1767.85
+  ],
+  "silhouette_scores": [
+    0.0299,
+    0.0344,
+    0.0453,
+    0.0476,
+    0.0487,
+    0.0486,
+    0.0681,
+    0.0823,
+    0.0677,
+    0.0872
+  ],
+  "k_optimal": 10,
+  "best_silhouette": 0.0625,
+  "explanation": "K=10 dipilih sebagai optimal berdasarkan Elbow Method dengan Silhouette Score tertinggi 0.0625"
+}

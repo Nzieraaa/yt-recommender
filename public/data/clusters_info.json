@@ -1,0 +1,314 @@
+{
+  "clusters": [
+    {
+      "id": 0,
+      "key": "chef",
+      "label_id": "Masakan & Chef International",
+      "label_en": "International Cooking & Chef",
+      "color": "#F59E0B",
+      "icon": "👨‍🍳",
+      "total_videos": 139,
+      "percentage": 3.0,
+      "avg_views": 12098209,
+      "avg_likes": 164063,
+      "avg_engagement": 0.0158,
+      "avg_duration_s": 647,
+      "top_channels": [
+        "Taste Show",
+        "MasterChef Indonesia",
+        "Maangchi",
+        "FoodyTrip 푸디트립",
+        "Arnold Poernomo"
+      ],
+      "top_keywords": [
+        "food",
+        "chef",
+        "korean",
+        "masterchef",
+        "cooking",
+        "street",
+        "recipe",
+        "street food"
+      ]
+    },
+    {
+      "id": 1,
+      "key": "cooking",
+      "label_id": "Resep Masakan Indonesia",
+      "label_en": "Indonesian Cooking Recipe",
+      "color": "#EF4444",
+      "icon": "🍳",
+      "total_videos": 152,
+      "percentage": 3.3,
+      "avg_views": 5792417,
+      "avg_likes": 115082,
+      "avg_engagement": 0.0153,
+      "avg_duration_s": 527,
+      "top_channels": [
+        "Devina Hermawan",
+        "Fun Cooking with Yackikuka",
+        "PAP COOK",
+        "Suwandayari Sihite",
+        "Eliza Perkasa"
+      ],
+      "top_keywords": [
+        "resep",
+        "enak",
+        "bahan",
+        "tepung",
+        "sdm",
+        "telur",
+        "goreng",
+        "membuat"
+      ]
+    },
+    {
+      "id": 2,
+      "key": "kids",
+      "label_id": "Konten Anak & Animasi",
+      "label_en": "Kids & Animation",
+      "color": "#06B6D4",
+      "icon": "🧒",
+      "total_videos": 388,
+      "percentage": 8.4,
+      "avg_views": 251887908,
+      "avg_likes": 797227,
+      "avg_engagement": 0.0092,
+      "avg_duration_s": 1083,
+      "top_channels": [
+        "Cocomelon - Nursery Rhymes",
+        "Dhot Design",
+        "Indonesian Fairy Tales",
+        "iToonz",
+        "Kinderflix - Video Belajar Untuk Balita"
+      ],
+      "top_keywords": [
+        "anak",
+        "animasi",
+        "kids",
+        "anak anak",
+        "kartun",
+        "indonesia",
+        "animation",
+        "lucu"
+      ]
+    },
+    {
+      "id": 3,
+      "key": "academic",
+      "label_id": "Bimbel & Akademik",
+      "label_en": "Academic & Tutoring",
+      "color": "#6366F1",
+      "icon": "📐",
+      "total_videos": 218,
+      "percentage": 4.7,
+      "avg_views": 735772,
+      "avg_likes": 20314,
+      "avg_engagement": 0.0206,
+      "avg_duration_s": 1114,
+      "top_channels": [
+        "Aritmatika",
+        "BIG Course",
+        "BIMBEL ONLINE",
+        "Matematika Spekta",
+        "Le GuruLes"
+      ],
+      "top_keywords": [
+        "kelas",
+        "soal",
+        "matematika",
+        "sma",
+        "smp",
+        "matematika kelas",
+        "fisika",
+        "pembahasan"
+      ]
+    },
+    {
+      "id": 4,
+      "key": "tech",
+      "label_id": "Teknologi & Programming",
+      "label_en": "Tech & Programming",
+      "color": "#8B5CF6",
+      "icon": "💻",
+      "total_videos": 210,
+      "percentage": 4.5,
+      "avg_views": 5745759,
+      "avg_likes": 139875,
+      "avg_engagement": 0.0259,
+      "avg_duration_s": 1277,
+      "top_channels": [
+        "Dea Afrizal",
+        "Brackeys",
+        "Framework Indonesia",
+        "WPU",
+        "The Cherno"
+      ],
+      "top_keywords": [
+        "game",
+        "tutorial",
+        "programming",
+        "development",
+        "web",
+        "software",
+        "belajar",
+        "coding"
+      ]
+    },
+    {
+      "id": 5,
+      "key": "design",
+      "label_id": "Desain & Kreatif",
+      "label_en": "Design & Creative",
+      "color": "#EC4899",
+      "icon": "🎨",
+      "total_videos": 216,
+      "percentage": 4.7,
+      "avg_views": 654828,
+      "avg_likes": 17131,
+      "avg_engagement": 0.0293,
+      "avg_duration_s": 1600,
+      "top_channels": [
+        "Figma",
+        "Malewicz",
+        "Punit Chawla",
+        "Satori Graphics",
+        "The Futur Academy"
+      ],
+      "top_keywords": [
+        "design",
+        "figma",
+        "tutorial",
+        "designer",
+        "adobe",
+        "design design",
+        "web design",
+        "web"
+      ]
+    },
+    {
+      "id": 6,
+      "key": "motivation",
+      "label_id": "Motivasi & Self-Development",
+      "label_en": "Motivation & Self-Development",
+      "color": "#10B981",
+      "icon": "💡",
+      "total_videos": 444,
+      "percentage": 9.6,
+      "avg_views": 6743593,
+      "avg_likes": 105172,
+      "avg_engagement": 0.0265,
+      "avg_duration_s": 1581,
+      "top_channels": [
+        "Christina Lie",
+        "Pagar Kehidupan",
+        "KARTINI GEN Z",
+        "Toko Film",
+        "Success Before 30"
+      ],
+      "top_keywords": [
+        "orang",
+        "hidup",
+        "cerita",
+        "motivasi",
+        "sukses",
+        "menjadi",
+        "dapat",
+        "film"
+      ]
+    },
+    {
+      "id": 7,
+      "key": "lifestyle",
+      "label_id": "Vlog, Otomotif & Lifestyle",
+      "label_en": "Vlog, Automotive & Lifestyle",
+      "color": "#84CC16",
+      "icon": "🚗",
+      "total_videos": 975,
+      "percentage": 21.0,
+      "avg_views": 17931626,
+      "avg_likes": 462549,
+      "avg_engagement": 0.0231,
+      "avg_duration_s": 1379,
+      "top_channels": [
+        "Arief Muhammad",
+        "AutonetMagz",
+        "BESOK PAGI",
+        "GadgetIn",
+        "Dokter Mobil Indonesia"
+      ],
+      "top_keywords": [
+        "instagram",
+        "mobil",
+        "indonesia",
+        "com",
+        "vlog",
+        "jangan",
+        "media",
+        "lupa"
+      ]
+    },
+    {
+      "id": 8,
+      "key": "music",
+      "label_id": "Musik, Religi & Hiburan",
+      "label_en": "Music, Religion & Entertainment",
+      "color": "#F97316",
+      "icon": "🎵",
+      "total_videos": 1623,
+      "percentage": 35.0,
+      "avg_views": 28780971,
+      "avg_likes": 427230,
+      "avg_engagement": 0.0189,
+      "avg_duration_s": 1273,
+      "top_channels": [
+        "Philosophy Matters",
+        "AN-NAWAWI",
+        "DJ Nansuya",
+        "English Fairy Tales",
+        "CHIBI MARUKO-CHAN - Bahasa Indonesia"
+      ],
+      "top_keywords": [
+        "indonesia",
+        "lagu",
+        "music",
+        "cover",
+        "terbaru",
+        "world",
+        "live",
+        "sholawat"
+      ]
+    },
+    {
+      "id": 9,
+      "key": "culinary",
+      "label_id": "Kuliner & Mukbang",
+      "label_en": "Culinary & Mukbang",
+      "color": "#F43F5E",
+      "icon": "🍜",
+      "total_videos": 273,
+      "percentage": 5.9,
+      "avg_views": 15772396,
+      "avg_likes": 229610,
+      "avg_engagement": 0.0175,
+      "avg_duration_s": 738,
+      "top_channels": [
+        "viele Rezepte",
+        "tanboy kun",
+        "Nex Carlos",
+        "Lecker und einfach",
+        "GONGSAM TABLE 이공삼"
+      ],
+      "top_keywords": [
+        "makan",
+        "mukbang",
+        "asmr",
+        "bakso",
+        "kuliner",
+        "makanan",
+        "pedas",
+        "food"
+      ]
+    }
+  ]
+}
